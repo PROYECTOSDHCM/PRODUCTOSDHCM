@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/laragon/www/2020 && php artisan breeze:install blade --no-interaction 2>&1222)",
+      "Bash(cd /c/laragon/www/2020 && php artisan migrate 2>&1)",
+      "Bash(php artisan:*)",
+      "Bash(php:*)",
+      "Bash(curl -s -w \"\\\\nHTTP_STATUS:%{http_code}\" -X GET \"http://127.0.0.1:8000/api/trades\" -H \"X-API-Key: b2e7fb6a3a313b90b968f8ecd0f53e72cd78835b932e8a6c81ada616a5d20376\" -H \"Accept: application/json\")",
+      "Bash(python send_trade.py)",
+      "Bash(npm install chart.js)"
+    ]
+  }
+}
